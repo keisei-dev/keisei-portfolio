@@ -1,0 +1,32 @@
+---
+interface Props {
+  url: string;
+  src: string;
+  srcset?: string;
+  sizes?: string;
+  width: number;
+  height: number;
+  alt: string;
+  natural?: boolean;
+}
+
+const { url, src, srcset, sizes, width, height, alt, natural = false } = Astro.props;
+---
+
+<figure class="case__media browser">
+  <div class="browser__bar" aria-hidden="true">
+    <span class="code-dots"><i></i><i></i><i></i></span>
+    <span class="browser__url">{url}</span>
+  </div>
+  <img
+    class:list={["browser__shot", natural && "browser__shot--natural"]}
+    src={src}
+    srcset={srcset}
+    sizes={sizes}
+    width={width}
+    height={height}
+    loading="lazy"
+    decoding="async"
+    alt={alt}
+  />
+</figure>
