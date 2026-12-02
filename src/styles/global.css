@@ -1172,10 +1172,9 @@ body::before {
   object-position: top center;
 }
 .browser__shot--natural { aspect-ratio: 1600 / 893; }
-.case-row:hover .case__media.browser {
-  transform: translateY(-4px);
+.case-row:hover .case__media.browser,
+.case-row:focus-within .case__media.browser {
   border-color: color-mix(in srgb, var(--accent) 45%, var(--line-strong));
-  box-shadow: 0 28px 60px rgba(0, 0, 0, 0.55);
 }
 
 /* Featured: one number size everywhere, sit numbers on the title line */
@@ -1286,7 +1285,9 @@ body::before {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .case__media.browser, .case-row:hover .case__media.browser { transition: none; transform: none; }
+  .case__media.browser,
+  .case-row:hover .case__media.browser,
+  .browser__shot { transition: none; transform: none; }
 }
 
 /* Other projects: kicker matches every other kicker */
@@ -1380,7 +1381,99 @@ html.js:not(.reduce) .code-static { display: none; }
   .email-big,
   .email-big .arrow,
   .contact-list .arrow,
-  .case__links a {
+  .case__links a,
+  .case__title-row h3::after,
+  .browser__shot {
     transition: none;
+  }
+}
+
+/* Magazine numbers sit behind the title, not over the screenshot. */
+.cases .case-text,
+.cases .case-row,
+.cases .case__body {
+  position: relative;
+}
+
+.cases .case-text {
+  grid-template-columns: 1fr;
+}
+
+.cases .case-index {
+  position: absolute;
+  z-index: 0;
+  top: 0.12em;
+  left: 0;
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: clamp(7.5rem, 14vw, 11rem);
+  font-weight: 400;
+  line-height: 0.75;
+  letter-spacing: -0.04em;
+  color: #ffffff;
+  opacity: 0.08;
+  pointer-events: none;
+  user-select: none;
+}
+
+.cases .case__body,
+.cases .case__media {
+  position: relative;
+  z-index: 1;
+}
+
+.case__title-row h3 {
+  position: relative;
+}
+
+.case__title-row h3::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -0.22em;
+  width: 100%;
+  height: 1px;
+  background: var(--accent);
+  transform: scaleX(0);
+  transform-origin: left center;
+  pointer-events: none;
+}
+
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .browser__shot {
+    transition: transform 500ms ease-out;
+    transform-origin: center center;
+  }
+  .case__title-row h3::after {
+    transition: transform 500ms ease-out;
+  }
+  .case-row:hover .browser__shot,
+  .case-row:focus-within .browser__shot {
+    transform: scale(1.035);
+  }
+  .case-row:hover .case__title-row h3::after,
+  .case-row:focus-within .case__title-row h3::after,
+  .case-text:hover .case__title-row h3::after,
+  .case-text:focus-within .case__title-row h3::after {
+    transform: scaleX(1);
+  }
+}
+
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: reduce) {
+  .case-row:hover .case__title-row h3,
+  .case-row:focus-within .case__title-row h3,
+  .case-text:hover .case__title-row h3,
+  .case-text:focus-within .case__title-row h3 {
+    color: var(--accent);
+  }
+}
+
+@media (max-width: 900px) {
+  .cases .case-index {
+    font-size: clamp(4.25rem, 18vw, 5.75rem);
+    top: 0.02em;
+    left: 0;
   }
 }
