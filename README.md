@@ -1,6 +1,6 @@
 # Keisei Kondo
 
-Portfolio for Keisei Kondo, a full-stack developer in Vancouver. Dark editorial page: Instrument Serif, Satoshi, a stroke-drawn name, and screenshots of shipped work.
+Portfolio for Keisei Kondo, a full-stack developer in Vancouver. One dark page: Instrument Serif headings, a stroke-drawn name, Satoshi body text, and screenshots of shipped work.
 
 **Live:** [keisei-portfolio.vercel.app](https://keisei-portfolio.vercel.app)
 
@@ -17,16 +17,20 @@ Portfolio for Keisei Kondo, a full-stack developer in Vancouver. Dark editorial 
 
 ```
 src/
-├── pages/index.astro          # page
-├── layouts/Base.astro         # document, meta, motion
-├── components/                # header, hero, work, about, skills, contact
-├── config.ts                  # site links, including the Salon AUBE URL
-├── scripts/motion.ts          # name stroke, typed code, reveals, project track
-└── styles/global.css          # approved design
+├── pages/index.astro       # the page
+├── layouts/Base.astro      # document shell, meta, and motion
+├── components/             # header, hero, work, about, skills, contact, footer
+├── config.ts               # site title, description, and outbound links
+├── data/profileCode.ts     # hero keisei.ts tokens
+├── scripts/motion.ts       # name stroke, typed code, reveals, project track
+└── styles/global.css
 public/
 ├── Keisei_Kondo_Resume.pdf
-├── images/                    # project screenshots
-└── fonts/                     # Satoshi and the Japanese name subset
+├── favicon.svg
+├── favicon.ico
+├── og.png
+├── images/                 # project screenshots
+└── fonts/                  # Satoshi and the Japanese name subset
 ```
 
 ## Getting started
@@ -38,10 +42,6 @@ npm run build      # writes dist/
 npm run preview    # serves dist/
 npm run type-check
 ```
-
-## Salon AUBE link
-
-The live link is `SALON_AUBE_URL` in `src/config.ts`. It points at the English sample, https://salon-aube-sample.vercel.app/en.
 
 ## Deployment
 
