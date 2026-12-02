@@ -15,9 +15,5 @@ export const LINKEDIN_URL = "https://www.linkedin.com/in/keisei-kondo";
 
 export const RESUME_PATH = "/Keisei_Kondo_Resume.pdf";
 
-/**
- * Salon AUBE live site.
- * TODO: swap this single value to the English Salon AUBE URL
- * once keisei-dev/salon-aube-sample ships that version.
- */
-export const SALON_AUBE_URL = "https://salon-aube-sample.vercel.app/";
+/** Salon AUBE live site. Change this one value if the public URL moves. */
+export const SALON_AUBE_URL = "https://salon-aube-sample.vercel.app/en";

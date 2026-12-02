@@ -41,7 +41,7 @@ npm run type-check
 
 ## Salon AUBE link
 
-The live link is `SALON_AUBE_URL` in `src/config.ts`. It currently points at the sample site. When the English version is ready, change that one constant and replace `public/images/salon-aube.webp`.
+The live link is `SALON_AUBE_URL` in `src/config.ts`. It points at the English sample, https://salon-aube-sample.vercel.app/en.
 
 ## Deployment
 
