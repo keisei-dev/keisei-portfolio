@@ -1,4 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Keisei Kondo">
-  <rect width="32" height="32" rx="7" fill="#0d0c0b"/>
-  <path fill="#f3eee6" d="M8.8 6.4h3.35V15l6.15-8.6h4.05l-7.15 9.55 7.55 9.65h-4.15l-6.45-8.35v8.35H8.8V6.4z"/>
+  <defs>
+    <clipPath id="clip-03"><rect width="32" height="32" rx="4.5"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip-03)">
+    <rect width="32" height="32" rx="4.5" fill="#0d0c0b"/>
+    <path d="M6.55 6.05H9.48V18.09H9.62L11.8 15.85L15.7 12.08H19.18L13.55 17.55L19.8 25.98H16.27L11.42 19.22L9.48 21.02V25.98H6.55Z" fill="#f3eee6" stroke="#f3eee6" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round" paint-order="stroke fill"/>
+    <path d="M23.11 26.25Q21.82 26.25 21.29 25.71Q20.77 25.17 20.77 24.39V23.69Q20.77 22.91 21.29 22.37Q21.82 21.83 23.11 21.83Q24.4 21.83 24.93 22.37Q25.45 22.91 25.45 23.69V24.39Q25.45 25.17 24.93 25.71Q24.4 26.25 23.11 26.25Z" fill="#c9944a" stroke="#c9944a" stroke-width="0.35" stroke-linejoin="round" stroke-linecap="round" paint-order="stroke fill"/>
+  </g>
+  <rect x="0.4" y="0.4" width="31.2" height="31.2" rx="4.1" fill="none" stroke="#f3eee6" stroke-opacity="0.14" stroke-width="0.8"/>
 </svg>

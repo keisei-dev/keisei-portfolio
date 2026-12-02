@@ -814,12 +814,12 @@ body::before {
 .code-window .str { color: var(--ink); }
 .code-window .cursor {
   display: inline-block;
-  width: 0.5rem;
-  height: 0.95em;
+  width: 0.45em;
+  height: 1.17em;
+  margin-left: 2px;
   background: var(--accent);
-  transform: translateY(2px);
-  animation: caret 1s steps(1) infinite;
   vertical-align: text-bottom;
+  animation: caret 1s steps(1) infinite;
 }
 
 @keyframes caret {
