@@ -2,6 +2,7 @@
   "name": "keisei-portfolio",
   "version": "0.0.0",
   "private": true,
+  "description": "Portfolio site for Keisei Kondo.",
   "type": "module",
   "scripts": {
     "dev": "astro dev",
