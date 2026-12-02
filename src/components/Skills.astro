@@ -1,0 +1,114 @@
+---
+import {
+  siAstro,
+  siCss,
+  siExpress,
+  siGit,
+  siGithub,
+  siGithubactions,
+  siHtml5,
+  siJavascript,
+  siNeon,
+  siNextdotjs,
+  siNodedotjs,
+  siPostgresql,
+  siReact,
+  siSass,
+  siSocketdotio,
+  siSupabase,
+  siTailwindcss,
+  siTypescript,
+  siVercel,
+  siVitest,
+} from "simple-icons";
+
+type Skill = {
+  name: string;
+  path?: string;
+  svg?: string;
+};
+
+const rest = `<svg class="skill-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="6" cy="12" r="2.2"/><circle cx="18" cy="7" r="2.2"/><circle cx="18" cy="17" r="2.2"/><path d="M8 11.2 15.8 8.1M8 12.8l7.8 3.1"/></svg>`;
+
+const session = `<svg class="skill-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M12 4.2a7.8 7.8 0 1 0 7.6 9.4 3.1 3.1 0 0 1-4.2-4.1A7.8 7.8 0 0 0 12 4.2Z"/><circle cx="10" cy="11" r="0.8" fill="currentColor" stroke="none"/><circle cx="13.2" cy="14.2" r="0.8" fill="currentColor" stroke="none"/></svg>`;
+
+const supertest = `<svg class="skill-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M8 4h8v4.5L13.5 12 16 15.5V20H8v-4.5L10.5 12 8 8.5V4Z"/><path d="M8 4h8"/></svg>`;
+
+const groups: { title: string; items: Skill[] }[] = [
+  {
+    title: "Front-end",
+    items: [
+      { name: "TypeScript", path: siTypescript.path },
+      { name: "JavaScript", path: siJavascript.path },
+      { name: "HTML", path: siHtml5.path },
+      { name: "CSS", path: siCss.path },
+      { name: "SCSS", path: siSass.path },
+      { name: "React", path: siReact.path },
+      { name: "Next.js", path: siNextdotjs.path },
+      { name: "Astro", path: siAstro.path },
+      { name: "Tailwind CSS", path: siTailwindcss.path },
+    ],
+  },
+  {
+    title: "Back-end",
+    items: [
+      { name: "Node.js", path: siNodedotjs.path },
+      { name: "Express", path: siExpress.path },
+      { name: "REST APIs", svg: rest },
+      { name: "Socket.IO", path: siSocketdotio.path },
+      { name: "Session-based auth", svg: session },
+      { name: "PostgreSQL", path: siPostgresql.path },
+      { name: "Supabase", path: siSupabase.path },
+      { name: "Neon", path: siNeon.path },
+    ],
+  },
+  {
+    title: "Testing & CI",
+    items: [
+      { name: "Vitest", path: siVitest.path },
+      { name: "Supertest", svg: supertest },
+      { name: "GitHub Actions CI", path: siGithubactions.path },
+    ],
+  },
+  {
+    title: "Tools",
+    items: [
+      { name: "Git", path: siGit.path },
+      { name: "GitHub", path: siGithub.path },
+      { name: "Vercel", path: siVercel.path },
+    ],
+  },
+];
+---
+
+<section class="section" id="skills" aria-labelledby="skills-heading">
+  <div class="wrap">
+    <header class="section-head reveal">
+      <p class="section-kicker">Stack</p>
+      <h2 id="skills-heading">Skills</h2>
+    </header>
+    <div class="skill-grid reveal">
+      {
+        groups.map((group) => (
+          <section class="skill-group">
+            <h3>{group.title}</h3>
+            <ul>
+              {group.items.map((item) => (
+                <li class="skill-item">
+                  {item.path ? (
+                    <svg class="skill-icon" viewBox="0 0 24 24" aria-hidden="true">
+                      <path fill="currentColor" d={item.path} />
+                    </svg>
+                  ) : (
+                    <span class="skill-svg" set:html={item.svg} />
+                  )}
+                  <span>{item.name}</span>
+                </li>
+              ))}
+            </ul>
+          </section>
+        ))
+      }
+    </div>
+  </div>
+</section>

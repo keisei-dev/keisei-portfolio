@@ -1,0 +1,44 @@
+---
+import { GITHUB_URL, RESUME_PATH } from "../config";
+import { renderProfileCode } from "../data/profileCode";
+import HeroName from "./HeroName.astro";
+
+const staticCode = renderProfileCode();
+---
+
+<section class="hero" aria-labelledby="hero-name">
+  <div class="wrap hero-stage">
+    <div class="hero-pair">
+      <h1 id="hero-name" class="visually-hidden">Keisei Kondo</h1>
+      <HeroName />
+      <aside class="code-window" aria-label="Profile as a TypeScript object">
+        <div class="code-window__bar">
+          <span class="code-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span class="code-window__file">keisei.ts</span>
+        </div>
+        <pre class="code-window__body" id="code-type"><span class="code-static" set:html={staticCode} /><span class="cursor" aria-hidden="true"></span></pre>
+      </aside>
+    </div>
+    <div class="hero-copy">
+      <p class="pitch">I build web apps for real businesses.</p>
+      <div class="hero-actions">
+        <a class="btn btn--solid" href="#work">View work</a>
+        <a class="btn btn--ghost" href={RESUME_PATH} target="_blank" rel="noopener">Resume</a>
+        <a class="btn btn--ghost" href={GITHUB_URL} target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script is:inline>
+  (function () {
+    var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (reduce) return;
+    document.querySelectorAll(".hero-draw path").forEach(function (path) {
+      try {
+        path.style.setProperty("--len", String(Math.ceil(path.getTotalLength())));
+      } catch (e) {}
+    });
+    document.documentElement.classList.add("hero-ready");
+  })();
+</script>

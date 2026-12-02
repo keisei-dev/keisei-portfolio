@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Keisei Kondo">
-  <rect width="32" height="32" rx="7" fill="#0a0a0b"/>
-  <rect x="7.2" y="18.4" width="2.1" height="2.1" fill="#dfe3e9" opacity="0.38"/>
-  <rect x="11.4" y="15.2" width="1.5" height="1.5" fill="#dfe3e9" opacity="0.62"/>
-  <rect x="14.6" y="10.4" width="3.4" height="3.4" fill="#f4f4f5"/>
-  <rect x="18.8" y="13.2" width="2.2" height="2.2" fill="#dfe3e9" opacity="0.88"/>
-  <rect x="17.2" y="17.6" width="1.4" height="1.4" fill="#dfe3e9" opacity="0.42"/>
-  <rect x="12.6" y="19.2" width="1.8" height="1.8" fill="#dfe3e9" opacity="0.55"/>
-  <rect x="21.6" y="8.6" width="1.2" height="1.2" fill="#dfe3e9" opacity="0.32"/>
-  <rect x="16.2" y="8.2" width="1.1" height="1.1" fill="#f4f4f5" opacity="0.7"/>
+  <defs>
+    <clipPath id="clip-03"><rect width="32" height="32" rx="4.5"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip-03)">
+    <rect width="32" height="32" rx="4.5" fill="#0d0c0b"/>
+    <path d="M6.55 6.05H9.48V18.09H9.62L11.8 15.85L15.7 12.08H19.18L13.55 17.55L19.8 25.98H16.27L11.42 19.22L9.48 21.02V25.98H6.55Z" fill="#f3eee6" stroke="#f3eee6" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round" paint-order="stroke fill"/>
+    <path d="M23.11 26.25Q21.82 26.25 21.29 25.71Q20.77 25.17 20.77 24.39V23.69Q20.77 22.91 21.29 22.37Q21.82 21.83 23.11 21.83Q24.4 21.83 24.93 22.37Q25.45 22.91 25.45 23.69V24.39Q25.45 25.17 24.93 25.71Q24.4 26.25 23.11 26.25Z" fill="#c9944a" stroke="#c9944a" stroke-width="0.35" stroke-linejoin="round" stroke-linecap="round" paint-order="stroke fill"/>
+  </g>
+  <rect x="0.4" y="0.4" width="31.2" height="31.2" rx="4.1" fill="none" stroke="#f3eee6" stroke-opacity="0.14" stroke-width="0.8"/>
 </svg>

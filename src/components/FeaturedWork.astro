@@ -1,0 +1,158 @@
+---
+import { SALON_AUBE_URL } from "../config";
+import BrowserShot from "./BrowserShot.astro";
+---
+
+<section class="section" id="work" aria-labelledby="work-heading">
+  <div class="wrap">
+    <header class="section-head reveal">
+      <p class="section-kicker">Shipped work</p>
+      <h2 id="work-heading">Featured work</h2>
+    </header>
+
+    <div class="cases">
+      <article class="case-text reveal from-right">
+        <p class="case-index" aria-hidden="true">01</p>
+        <div class="case__body">
+          <div class="case__title-row">
+            <h3>Tanaka Jidosha <span lang="ja" class="name-jp">田中自動車</span></h3>
+            <span class="badge">Client · In progress</span>
+          </div>
+          <p class="case__subline">Auto repair &amp; insurance · Amagasaki, Japan</p>
+          <p class="case__desc">
+            A long-running auto repair shop in Japan needed a public production site so local customers can find the shop, understand the services, and get in touch.
+          </p>
+          <dl class="meta">
+            <div>
+              <dt>Role</dt>
+              <dd>Building the production site</dd>
+            </div>
+            <div>
+              <dt>Stack</dt>
+              <dd>Next.js, TypeScript, Tailwind CSS</dd>
+            </div>
+          </dl>
+          <p class="case__links"><span class="muted-note">Live link coming when the site is ready</span></p>
+        </div>
+      </article>
+
+      <article class="case-row reveal from-left">
+        <BrowserShot
+          url="avancado-delta.vercel.app/admin"
+          src="/images/avancado-dashboard.webp"
+          srcset="/images/avancado-dashboard-800.webp 800w, /images/avancado-dashboard.webp 1600w"
+          sizes="(max-width: 900px) calc(100vw - 40px), 680px"
+          width={1600}
+          height={893}
+          natural
+          alt="Avancado admin console, Dashboard Overview: stat cards for members, reported posts, sitter events and places, a popular-posting-times bar chart, and a Needs review moderation queue"
+        />
+        <div class="case__body">
+          <p class="case-index">02</p>
+          <div class="case__title-row">
+            <h3>Avancado</h3>
+            <span class="badge">Team project</span>
+          </div>
+          <p class="case__subline">Pet community platform · Vancouver</p>
+          <p class="case__desc">
+            A Vancouver pet-community app where neighbours share their pets, find sitters, and post in the community. Admins need one place to keep the community safe and reviewed.
+          </p>
+          <dl class="meta">
+            <div>
+              <dt>Role</dt>
+              <dd>
+                Built the admin console: admin login, a dashboard with a date-range filter, user management, community and sitter-request moderation, ID verification review, and admin search. Also built the report flow for members.
+              </dd>
+            </div>
+            <div>
+              <dt>Contribution</dt>
+              <dd>About 28% of commits · 22 pull requests</dd>
+            </div>
+            <div>
+              <dt>Stack</dt>
+              <dd>Next.js, TypeScript, React, Tailwind CSS, Prisma, PostgreSQL, Supabase Auth</dd>
+            </div>
+          </dl>
+          <p class="case__links">
+            <a href="https://avancado-delta.vercel.app/" target="_blank" rel="noopener noreferrer">Live</a>
+            <a href="https://github.com/keisei-dev/avancado" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <span class="muted-note">Member and admin areas need a login</span>
+          </p>
+        </div>
+      </article>
+
+      <article class="case-row case-row--flip reveal from-right">
+        <BrowserShot
+          url="player-stats-gray.vercel.app"
+          src="/images/player-stats.webp"
+          srcset="/images/player-stats-800.webp 800w, /images/player-stats.webp 1600w"
+          sizes="(max-width: 900px) calc(100vw - 40px), 680px"
+          width={1600}
+          height={1000}
+          alt="Player Performance Explorer: a paginated table of World Cup 2026 player match records with search and filters"
+        />
+        <div class="case__body">
+          <p class="case-index">03</p>
+          <div class="case__title-row">
+            <h3>Player Performance Explorer</h3>
+            <span class="badge">Personal</span>
+          </div>
+          <p class="case__subline">Sports data explorer · World Cup 2026</p>
+          <p class="case__desc">
+            A large FIFA World Cup 2026 dataset needed a way to search, filter, edit, and rank player match performances over PostgreSQL. The app is covered by automated tests and GitHub Actions CI.
+          </p>
+          <dl class="meta">
+            <div>
+              <dt>Role</dt>
+              <dd>Built the Astro front end and the Express API</dd>
+            </div>
+            <div>
+              <dt>Stack</dt>
+              <dd>Astro, TypeScript, Express, PostgreSQL, Vitest, GitHub Actions</dd>
+            </div>
+          </dl>
+          <p class="case__links">
+            <a href="https://player-stats-gray.vercel.app" target="_blank" rel="noopener noreferrer">Live</a>
+            <a href="https://github.com/keisei-dev/player-stats" target="_blank" rel="noopener noreferrer">GitHub</a>
+          </p>
+        </div>
+      </article>
+
+      <article class="case-row reveal from-left">
+        <BrowserShot
+          url="Salon AUBE"
+          src="/images/salon-aube.webp"
+          srcset="/images/salon-aube-800.webp 800w, /images/salon-aube.webp 1600w"
+          sizes="(max-width: 900px) calc(100vw - 40px), 680px"
+          width={1600}
+          height={1000}
+          alt="Salon AUBE English landing page: script wordmark over a salon photograph, with Book now and See prices buttons"
+        />
+        <div class="case__body">
+          <p class="case-index">04</p>
+          <div class="case__title-row">
+            <h3>Salon AUBE</h3>
+            <span class="badge">Concept site</span>
+          </div>
+          <p class="case__subline">Hair salon · One-page site</p>
+          <p class="case__desc">
+            A fictional hair salon needed a production-style one-page site that presents the menu, reviews, access, and booking clearly on a phone.
+          </p>
+          <dl class="meta">
+            <div>
+              <dt>Role</dt>
+              <dd>Designed and built the site</dd>
+            </div>
+            <div>
+              <dt>Stack</dt>
+              <dd>Next.js, TypeScript, Tailwind CSS</dd>
+            </div>
+          </dl>
+          <p class="case__links">
+            <a href={SALON_AUBE_URL} target="_blank" rel="noopener noreferrer">Live</a>
+          </p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
