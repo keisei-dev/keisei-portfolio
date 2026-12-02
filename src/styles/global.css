@@ -159,11 +159,11 @@ body::before {
   display: block;
   width: min(100%, 36rem);
   height: auto;
-  color: var(--ink);
+  color: #ffffff;
   overflow: visible;
 }
 
-.hero-draw path { fill: currentColor; }
+.hero-draw path { fill: #ffffff; }
 
 @keyframes hero-stroke {
   0% {
@@ -194,9 +194,9 @@ body::before {
 
 @media (prefers-reduced-motion: no-preference) {
   html:not(.no-js) .hero-draw path {
-    fill: currentColor;
+    fill: #ffffff;
     fill-opacity: 0;
-    stroke: currentColor;
+    stroke: #ffffff;
     stroke-width: 7px;
     stroke-linecap: round;
     stroke-linejoin: round;
@@ -220,7 +220,7 @@ body::before {
 @media (prefers-reduced-motion: reduce) {
   .hero-draw path {
     animation: none;
-    fill: currentColor;
+    fill: #ffffff;
     fill-opacity: 1;
     stroke: none;
   }
@@ -314,11 +314,11 @@ body::before {
 
 .section-kicker {
   font-family: var(--font-mono);
-  font-size: 0.68rem;
-  letter-spacing: 0.14em;
+  font-size: 0.95rem;
+  letter-spacing: 0.12em;
   text-transform: uppercase;
   color: var(--faint);
-  margin-bottom: 0.55rem;
+  margin-bottom: 0.7rem;
 }
 
 .section-head h2,
@@ -358,8 +358,8 @@ body::before {
 .case__title-row {
   display: flex;
   flex-wrap: wrap;
-  align-items: baseline;
-  gap: 0.65rem 0.9rem;
+  align-items: center;
+  gap: 0.55rem 0.85rem;
   margin-bottom: 0.85rem;
 }
 
@@ -386,16 +386,15 @@ body::before {
 
 .badge {
   font-family: var(--font-mono);
-  font-size: 0.62rem;
-  letter-spacing: 0.1em;
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  line-height: 1;
   text-transform: uppercase;
   color: var(--accent);
   border: 1px solid color-mix(in srgb, var(--accent) 55%, transparent);
-  padding: 0.2rem 0.5rem;
+  padding: 0.42rem 0.72rem;
   border-radius: var(--radius);
   white-space: nowrap;
-  position: relative;
-  top: -0.12em;
 }
 
 .case__desc {
@@ -762,8 +761,8 @@ body::before {
   background: #141312;
   overflow: hidden;
   font-family: var(--font-mono);
-  font-size: 0.72rem;
-  line-height: 1.65;
+  font-size: 0.88rem;
+  line-height: 1.6;
   color: var(--ink);
   box-shadow: 0 16px 36px rgba(0, 0, 0, 0.4);
 }
@@ -1205,17 +1204,11 @@ body::before {
 }
 .contact-title em { font-style: italic; color: var(--accent); }
 .contact-title { font-style: normal; max-width: none; }
-.contact-lede {
-  margin-top: 1.8rem;
-  max-width: 30em;
-  color: var(--muted);
-  font-size: 1.05rem;
-}
 .email-big {
   display: inline-flex;
   align-items: baseline;
   gap: 0.35em;
-  margin-top: 1.4rem;
+  margin-top: 2rem;
   font-size: clamp(1.35rem, 2.7vw, 2.1rem);
   transition: color 0.15s ease, box-shadow 0.2s ease;
 }
