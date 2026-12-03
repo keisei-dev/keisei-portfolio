@@ -1419,9 +1419,9 @@ html.js:not(.reduce) .code-static { display: none; }
   position: absolute;
   left: 0;
   /* About 8–11px under the title baseline, just clear of the descenders. */
-  bottom: 0.2em;
+  bottom: 0.1em;
   width: 100%;
-  height: 1px;
+  height: 2px;
   background: var(--accent);
   transform: scaleX(0);
   transform-origin: left center;
