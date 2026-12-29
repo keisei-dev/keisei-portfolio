@@ -3,7 +3,6 @@ export type CodeToken = {
   v: string;
 };
 
-/** Tokens for the hero `keisei.ts` window, in type order. */
 export const profileCode: CodeToken[] = [
   { t: "k", v: "const " },
   { t: "key", v: "keisei" },
@@ -34,7 +33,7 @@ export const profileCode: CodeToken[] = [
   { t: "p", v: "\n  " },
   { t: "key", v: "building" },
   { t: "p", v: ": " },
-  { t: "str", v: '"Production site for Tanaka Jidosha"' },
+  { t: "str", v: '"Tanaka Jidosha site"' },
   { t: "p", v: "," },
   { t: "p", v: "\n  " },
   { t: "key", v: "based" },
