@@ -375,19 +375,6 @@ body::before {
   line-height: 1.1;
 }
 
-.name-jp {
-  display: inline-block;
-  margin-left: 0.55em;
-  font-family: "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif JP", "Source Han Serif JP", serif;
-  font-size: 0.5em;
-  font-style: normal;
-  font-weight: 400;
-  letter-spacing: 0.12em;
-  color: var(--muted);
-  vertical-align: middle;
-  transform: translateY(-0.12em);
-}
-
 .badge {
   font-family: var(--font-mono);
   font-size: 0.78rem;
