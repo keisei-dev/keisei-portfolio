@@ -1,5 +1,3 @@
-/** Visible strings and outbound links. Copy matches the approved mockup. */
-
 export const SITE_URL = "https://keisei-portfolio.vercel.app";
 
 export const SITE_TITLE = "Keisei Kondo — Full-Stack Developer";
@@ -15,5 +13,4 @@ export const LINKEDIN_URL = "https://www.linkedin.com/in/keisei-kondo";
 
 export const RESUME_PATH = "/Keisei_Kondo_Resume.pdf";
 
-/** Salon AUBE live site. Change this one value if the public URL moves. */
 export const SALON_AUBE_URL = "https://salon-aube-sample.vercel.app/en";
