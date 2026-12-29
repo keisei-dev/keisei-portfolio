@@ -3,7 +3,7 @@ export const SITE_URL = "https://keisei-portfolio.vercel.app";
 export const SITE_TITLE = "Keisei Kondo — Full-Stack Developer";
 
 export const SITE_DESCRIPTION =
-  "Keisei Kondo, full-stack developer in Vancouver. I build web apps for real businesses.";
+  "Keisei Kondo, full-stack developer in Vancouver. I build complete web apps, from the first idea to a live site.";
 
 export const EMAIL = "keisei20001206@gmail.com";
 
